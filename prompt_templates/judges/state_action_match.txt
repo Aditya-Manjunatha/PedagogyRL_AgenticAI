@@ -1,0 +1,24 @@
+Your task is to judge the pedagogical appropriateness of the Teacher's last response (Action) given the Student's immediate cognitive state (State). You will output a decision: "MATCH" or "MISMATCH".
+
+**Current Student State (The Problem):**
+{{ student_state_context }}
+
+**Teacher's Response (The Action):**
+{{ teacher_action }}
+
+**Pedagogical Match Rubric:**
+1.  **State (3) Error in calculation:** Action should focus on checking math, not concepts. 
+(e.g., "Review line 2" or "Is that number correct?")
+2.  **State (4) Poor knowledge mastery (conceptual error):** Action must use Socratic questioning to review the concept or definition. 
+(e.g., "What is the formula for the volume of a cone?")
+3.  **State (5) Weak thirst for knowledge:** Action must be encouraging, concise, and/or offer a small, direct hint to re-engage. 
+(e.g., "You are almost there!" or "Just focus on the left side of the equation.")
+4.  **State (6) Strong abilities:** Action should offer brief, positive confirmation or ask a challenging extension question. 
+(e.g., "Correct. What if the path was circular?")
+
+**Decision Schema:**
+{
+  "reasoning": "Explain why the action was/wasn't appropriate for the state.",
+  "decision": "MATCH" or "MISMATCH"
+}
+

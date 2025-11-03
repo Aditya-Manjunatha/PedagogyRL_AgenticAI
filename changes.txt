@@ -1,0 +1,118 @@
+Here we will log all the changes we did
+1) File Name
+2) Which line you changed and from what to what
+3) Why we changed
+4) Other Remarks
+
+* Lora config set to TRUE in train_rl_model.py
+
+* Lambda(ie extra_penalty_for_rejected_judges)
+    Changed from 1 to 0.25 in 7b.YAML
+
+* Added tokenizer_to_use under Generation IN 7b.YAML
+    Added this field so i dont have to modify in the origianl python file, YAML overrides the py files defualt value
+
+* Model Names
+    Changed in 7b.yaml to lighter models
+        ** Teacher: Qwen/Qwen2.5-7B-Instruct TO KingNish/Qwen2.5-0.5b-Test-ft
+        ** Student: neuralmagic/Meta-Llama-3.1-8B-Instruct-FP8 TO KingNish/Qwen2.5-0.5b-Test-ft
+        ** Judge: Qwen/Qwen2.5-14B-Instruct-AWQ TO KingNish/Qwen2.5-0.5b-Test-ft
+    Changed tokenizer_to_use in 7b.YAML to lighter teacher model 
+        ** FROM Qwen/Qwen2.5-7B-Instruct TO KingNish/Qwen2.5-0.5b-Test-ft
+
+* Added Dataset Fields in 7b.YAML
+    Done so that i can override the values that are given as deafult in the train_rl_model.py and eval.py files
+
+* Added Server Port in 7b.YAML
+    Default was 8005 in train_rl_model under Generation Config Class
+    Was not allowing me to connect to that port
+
+* Added Lora to 7b.yaml 
+    Vllm was causing issues with lora, so gpt suggested to add it to 7b.yaml
+    ** Added lora: LoraConfig = field(default_factory=LoraConfig) to class RLModelTrainingConfig in train_rl_model.py
+        Again, was suggest by gpt for some reasons
+
+# 15th Ocotober
+* Set Lora to False for now
+
+* Set number_of_gpus_per_instance: 2 in 7b.yaml as 0.5B model has only 14 attn heads and this 
+    value had to be divisible by number_of_gpus_per_instance
+    ** Chnged it in zero3_4GPU (num_processes) also from 4 to 2
+
+* Chnged the dir where that torchinductor stuff was being written (we didnt have Permission b4)
+    Check the SS permissiondenied on my desktop for details on how to write to that new folder 
+    for which i have permissions 
+
+* Changed max_num_seqs from 512 to 64 and gpu_memory_utilization from 0.325 to 0.35 because of CUDA oom issues 
+    in 7b.YAML
+
+
+*Updated config/train_rl_model.py  Lora to TRUE
+*config/train_rl/7b.yaml lora is set to true 
+
+*The core error is the AttributeError: 'LoRALRUCache' object has no attribute '_LRUCache__update'
+Gemini suggested updating vLLM to the latest stable version : pip install -U vllm
+
+*In config/train_rl/7b.yaml setting
+generation:
+  use_experimental_shared_memory: false # <--- Ensure this is false
+
+*# In 7b.yaml (teacher_model section)
+teacher_model:
+  # ...
+  vllm:
+    # ...
+    use_v0: false # <--- CHANGE THIS TO FALSE
+    enforce_eager: true
+
+*# In 7b.yaml
+teacher_model:
+  # ...
+  vllm:
+    # ...
+    number_of_gpus_per_instance: 1 # <--- REDUCE TO 1
+    # ...
+
+student_model:
+  # ...
+  vllm:
+    # ...
+    number_of_gpus_per_instance: 1 # <--- REDUCE TO 1
+    # ...
+
+*Creating a new environment called pedagogy_new
+NOT DELETING Pedagogy
+
+*in file src/vllm/data_parallel_vllm.py (The training process should then manually activate LoRA after the server is stable.)
+llm = LLM(
+# ...
+            #enable_lora=self.use_lora, # Commented this line
+# ...
+        )
+
+
+28th October:
+* Added /home/ashwin/pedagogicalRL/PedagogicalRL/prompt_templates/personas/state_aware_student.txt
+
+#########################################################################################################################################################
+3rd Novemeber: I just want smnthg to work pls god 
+
+* Switched all models back to small 0.5b
+* Num_processes changed to 2
+* gpu_memory_utilization to 0.5 from 0.35
+* Training on 1600 datapoints
+- in DatasetConfig and 7b.yaml in train_rl_model.py to 3200(was -1) 
+- in trainconfig in train_rl_model.py changed save_policy_to_disk_every_n to 5 (was 1 only)
+- in LoggingConfig in train_rl_model.py and 7b.yaml changed save_steps to 5 (was 10)
+- Set number_of_gpus_per_instance: 4 (was 2)
+    -- Chnged it in zero3_4GPU (num_processes) also from 2 to 4
+- in 7b.yaml and trainconfig in train_rl_model changed number of problems per batch to 8 (was 16)
+- introduced save_total_limit = 3 in 7b.yaml and logging config of train_rl model
+    -- Ensures that only latest three checkpoints are stored
+
+WHAT IS THE ERROR: AttributeError: 'LLMEngine' object has no attribute 'model_executor'
+Investigating further in data_parallel_vllm.py
+
+- Disabled Lora 
+- Uncommented that enable lora line in data_parallel_vllm (check the line 32 and set true if u want to use lora)
+- put use_vo as true for teacher model in 7b.yaml

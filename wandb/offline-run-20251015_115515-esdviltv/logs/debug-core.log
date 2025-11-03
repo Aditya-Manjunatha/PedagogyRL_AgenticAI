@@ -1,0 +1,7 @@
+{"time":"2025-10-15T11:55:15.546948632+05:30","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpv1rnsx7a/port-414805.txt","pid":414805,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-10-15T11:55:15.548473312+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":414805}
+{"time":"2025-10-15T11:55:15.548450778+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-414805-415089-1803636870/socket","Net":"unix"}}
+{"time":"2025-10-15T11:55:15.722057225+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-10-15T11:55:15.728105618+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"esdviltv","id":"1(@)"}
+{"time":"2025-10-15T11:55:15.866561898+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"esdviltv","id":"1(@)"}
+{"time":"2025-10-15T12:00:45.601578221+05:30","level":"INFO","msg":"server: parent process exited, terminating service process"}

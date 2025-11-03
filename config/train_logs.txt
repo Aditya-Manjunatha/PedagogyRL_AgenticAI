@@ -1,0 +1,119 @@
+(pedagogy_new) ashwin@catanzaro:~/pedagogicalRL/PedagogicalRL$ accelerate launch --config_file config/deepspeed/zero3_4GPU.yaml train_rl.py --config-name 7b
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+W1103 17:58:56.882000 3335856 site-packages/torch/distributed/run.py:792] 
+W1103 17:58:56.882000 3335856 site-packages/torch/distributed/run.py:792] *****************************************
+W1103 17:58:56.882000 3335856 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1103 17:58:56.882000 3335856 site-packages/torch/distributed/run.py:792] *****************************************
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+INFO 11-03 17:59:03 [__init__.py:239] Automatically detected platform cuda.
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:59:03 [__init__.py:239] Automatically detected platform cuda.
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:59:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 11-03 17:59:03 [__init__.py:239] Automatically detected platform cuda.
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+2025-11-03 17:59:08,579 | rank:2 | gpu_logger | INFO | GPU2: 22975.8/49140.0 MB (46.8%) | RAM: 158.5/251.4 GB (63.0%) | Loading datasets from [{'name_or_path': 'rd211/Big-Math-RL-Verified-Filtered', 'split': 'train', 'ratio': 1.0}]
+2025-11-03 17:59:08,678 | rank:1 | gpu_logger | INFO | GPU1: 9691.8/49140.0 MB (19.7%) | RAM: 158.5/251.4 GB (63.0%) | Loading datasets from [{'name_or_path': 'rd211/Big-Math-RL-Verified-Filtered', 'split': 'train', 'ratio': 1.0}]
+2025-11-03 17:59:08,684 | rank:3 | gpu_logger | INFO | GPU3: 6725.1/49140.0 MB (13.7%) | RAM: 158.5/251.4 GB (63.0%) | Loading datasets from [{'name_or_path': 'rd211/Big-Math-RL-Verified-Filtered', 'split': 'train', 'ratio': 1.0}]
+2025-11-03 17:59:08,730 | rank:0 | gpu_logger | INFO | GPU0: 7109.1/49140.0 MB (14.5%) | RAM: 158.5/251.4 GB (63.0%) | Loading datasets from [{'name_or_path': 'rd211/Big-Math-RL-Verified-Filtered', 'split': 'train', 'ratio': 1.0}]
+No validation datasets provided or an error occurred while loading them.
+Key 'eval_datasets' not in 'DatasetConfig'
+    full_key: dataset.eval_datasets
+    reference_type=DatasetConfig
+    object_type=DatasetConfig
+2025-11-03 17:59:12,417 | rank:0 | gpu_logger | INFO | GPU0: 7109.1/49140.0 MB (14.5%) | RAM: 155.5/251.4 GB (61.9%) | Loaded 3200 training examples
+No validation datasets provided or an error occurred while loading them.
+Key 'eval_datasets' not in 'DatasetConfig'
+    full_key: dataset.eval_datasets
+    reference_type=DatasetConfig
+    object_type=DatasetConfig
+2025-11-03 17:59:12,925 | rank:3 | gpu_logger | INFO | GPU3: 6725.1/49140.0 MB (13.7%) | RAM: 151.1/251.4 GB (60.1%) | Loaded 3200 training examples
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+No validation datasets provided or an error occurred while loading them.
+Key 'eval_datasets' not in 'DatasetConfig'
+    full_key: dataset.eval_datasets
+    reference_type=DatasetConfig
+    object_type=DatasetConfig
+2025-11-03 17:59:15,628 | rank:2 | gpu_logger | INFO | GPU2: 32591.1/49140.0 MB (66.3%) | RAM: 138.7/251.4 GB (55.2%) | Loaded 3200 training examples
+`torch_dtype` is deprecated! Use `dtype` instead!
+No validation datasets provided or an error occurred while loading them.
+Key 'eval_datasets' not in 'DatasetConfig'
+    full_key: dataset.eval_datasets
+    reference_type=DatasetConfig
+    object_type=DatasetConfig
+2025-11-03 17:59:22,961 | rank:1 | gpu_logger | INFO | GPU1: 9691.8/49140.0 MB (19.7%) | RAM: 138.1/251.4 GB (54.9%) | Loaded 3200 training examples
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:05<00:00,  1.26s/it]
+Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:05<00:00,  1.26s/it]
+
+Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:05<00:00,  1.39s/it]
+Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:06<00:00,  1.70s/it]
+Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:06<00:00,  1.70s/it]
+Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:06<00:00,  1.70s/it]
+Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:06<00:00,  1.70s/it]
+2025-11-03 17:59:39,015 | rank:2 | gpu_logger | INFO | GPU2: 33653.8/49140.0 MB (68.5%) | RAM: 137.8/251.4 GB (54.8%) | Node ID: 0, Process ID: 2, Number of processes: 4
+2025-11-03 17:59:39,015 | rank:1 | gpu_logger | INFO | GPU1: 20369.8/49140.0 MB (41.5%) | RAM: 137.8/251.4 GB (54.8%) | Node ID: 0, Process ID: 1, Number of processes: 4
+2025-11-03 17:59:39,054 | rank:3 | gpu_logger | INFO | GPU3: 17403.1/49140.0 MB (35.4%) | RAM: 137.8/251.4 GB (54.8%) | Node ID: 0, Process ID: 3, Number of processes: 4
+2025-11-03 17:59:39,071 | rank:2 | gpu_logger | INFO | GPU2: 33653.8/49140.0 MB (68.5%) | RAM: 137.8/251.4 GB (54.8%) | Last checkpoint: None
+2025-11-03 17:59:39,072 | rank:2 | gpu_logger | INFO | GPU2: 33653.8/49140.0 MB (68.5%) | RAM: 137.8/251.4 GB (54.8%) | Training...
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+2025-11-03 17:59:39,091 | rank:1 | gpu_logger | INFO | GPU1: 20369.8/49140.0 MB (41.5%) | RAM: 137.8/251.4 GB (54.8%) | Last checkpoint: None
+2025-11-03 17:59:39,091 | rank:1 | gpu_logger | INFO | GPU1: 20369.8/49140.0 MB (41.5%) | RAM: 137.8/251.4 GB (54.8%) | Training...
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+2025-11-03 17:59:39,129 | rank:3 | gpu_logger | INFO | GPU3: 17403.1/49140.0 MB (35.4%) | RAM: 137.9/251.4 GB (54.8%) | Last checkpoint: None
+2025-11-03 17:59:39,130 | rank:3 | gpu_logger | INFO | GPU3: 17403.1/49140.0 MB (35.4%) | RAM: 137.9/251.4 GB (54.8%) | Training...
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+2025-11-03 17:59:39,529 | rank:0 | gpu_logger | INFO | GPU0: 16771.1/49140.0 MB (34.1%) | RAM: 137.8/251.4 GB (54.8%) | Node ID: 0, Process ID: 0, Number of processes: 4
+Parameter Offload - Persistent parameters statistics: param_count = 141, numel = 333312
+2025-11-03 17:59:40,145 | rank:0 | gpu_logger | INFO | GPU0: 16771.1/49140.0 MB (34.1%) | RAM: 137.9/251.4 GB (54.8%) | Last checkpoint: None
+2025-11-03 17:59:40,146 | rank:0 | gpu_logger | INFO | GPU0: 16771.1/49140.0 MB (34.1%) | RAM: 137.9/251.4 GB (54.8%) | Training...
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+[2025-11-03 17:59:40,430][accelerate.accelerator][WARNING] - Gradient accumulation steps mismatch: GradientAccumulationPlugin has 1, DeepSpeed config has 8. Using DeepSpeed's value.
+[2025-11-03 17:59:40,937] [WARNING] [engine.py:1406:_do_optimizer_sanity_check] **** You are using ZeRO with an untested optimizer, proceed with caution *****
+Parameter Offload - Persistent parameters statistics: param_count = 141, numel = 333312
+  0%|                                                                                                                                                   | 0/800 [00:00<?, ?it/s]2025-11-03 17:59:48,507 | rank:2 | gpu_logger | INFO | GPU2: 43589.8/49140.0 MB (88.7%) | RAM: 137.9/251.4 GB (54.8%) | Saving the model to checkpoints
+2025-11-03 17:59:48,507 | rank:1 | gpu_logger | INFO | GPU1: 30303.8/49140.0 MB (61.7%) | RAM: 137.9/251.4 GB (54.8%) | Saving the model to checkpoints
+2025-11-03 17:59:48,507 | rank:3 | gpu_logger | INFO | GPU3: 27337.1/49140.0 MB (55.6%) | RAM: 137.9/251.4 GB (54.8%) | Saving the model to checkpoints
+2025-11-03 17:59:48,507 | rank:0 | gpu_logger | INFO | GPU0: 27615.1/49140.0 MB (56.2%) | RAM: 137.9/251.4 GB (54.8%) | Saving the model to checkpoints
+2025-11-03 18:00:30,359 | rank:0 | gpu_logger | INFO | GPU0: 29695.1/49140.0 MB (60.4%) | RAM: 149.5/251.4 GB (59.4%) | Model saved to checkpoints
+2025-11-03 18:00:30,359 | rank:2 | gpu_logger | INFO | GPU2: 45669.8/49140.0 MB (92.9%) | RAM: 149.5/251.4 GB (59.4%) | Model saved to checkpoints
+2025-11-03 18:00:30,359 | rank:3 | gpu_logger | INFO | GPU3: 29419.1/49140.0 MB (59.9%) | RAM: 149.5/251.4 GB (59.4%) | Model saved to checkpoints
+2025-11-03 18:00:30,359 | rank:1 | gpu_logger | INFO | GPU1: 32383.8/49140.0 MB (65.9%) | RAM: 149.5/251.4 GB (59.4%) | Model saved to checkpoints
+2025-11-03 18:00:38,081 | rank:0 | gpu_logger | INFO | GPU0: 27615.1/49140.0 MB (56.2%) | RAM: 136.4/251.4 GB (54.3%) | Entered with 64 prompts
+2025-11-03 18:00:38,082 | rank:0 | gpu_logger | INFO | GPU0: 27615.1/49140.0 MB (56.2%) | RAM: 136.4/251.4 GB (54.3%) | Generating completions for 8 unique problems, with 8 generations each and answers ['-1', '-1', '-1', '-1', '-1', '-1', '-1', '-1', '2014', '2014', '2014', '2014', '2014', '2014', '2014', '2014', '8', '8', '8', '8', '8', '8', '8', '8', '24', '24', '24', '24', '24', '24', '24', '24', '0', '0', '0', '0', '0', '0', '0', '0', '-3969', '-3969', '-3969', '-3969', '-3969', '-3969', '-3969', '-3969', '27', '27', '27', '27', '27', '27', '27', '27', '14', '14', '14', '14', '14', '14', '14', '14']
+Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+2025-11-03 18:02:36,883 | rank:3 | gpu_logger | INFO | GPU3: 26687.8/49140.0 MB (54.3%) | RAM: 100.5/251.4 GB (40.0%) | Waiting for the batch to be ready
+2025-11-03 18:02:36,881 | rank:2 | gpu_logger | INFO | GPU2: 42860.4/49140.0 MB (87.2%) | RAM: 100.5/251.4 GB (40.0%) | Waiting for the batch to be ready
+2025-11-03 18:02:36,892 | rank:1 | gpu_logger | INFO | GPU1: 29574.4/49140.0 MB (60.2%) | RAM: 100.5/251.4 GB (40.0%) | Waiting for the batch to be ready

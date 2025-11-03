@@ -1,0 +1,576 @@
+(pedagogy_new) ashwin@catanzaro:~/pedagogicalRL/PedagogicalRL$ ls -l /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm
+total 316828
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 adapter_commons
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 assets
+drwxrwxr-x  5 ashwin ashwin      4096 Oct 21 15:23 attention
+-rw-rw-r--  1 ashwin ashwin      2171 Oct 21 15:23 beam_search.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 benchmarks
+-rw-rw-r--  1 ashwin ashwin 238206064 Oct 21 15:23 _C.abi3.so
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 compilation
+-rw-rw-r--  1 ashwin ashwin    167266 Oct 21 15:23 config.py
+-rw-rw-r--  1 ashwin ashwin      4989 Oct 21 15:23 connections.py
+drwxrwxr-x  4 ashwin ashwin      4096 Oct 21 15:23 core
+-rw-rw-r--  1 ashwin ashwin     27872 Oct 21 15:23 cumem_allocator.abi3.so
+-rw-rw-r--  1 ashwin ashwin     58938 Oct 21 15:23 _custom_ops.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 device_allocator
+drwxrwxr-x  5 ashwin ashwin      4096 Oct 21 15:23 distributed
+drwxrwxr-x  5 ashwin ashwin      4096 Oct 21 15:23 engine
+drwxrwxr-x  5 ashwin ashwin      4096 Oct 21 15:23 entrypoints
+-rw-rw-r--  1 ashwin ashwin       748 Oct 21 15:23 env_override.py
+-rw-rw-r--  1 ashwin ashwin     30560 Oct 21 15:23 envs.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 executor
+-rw-rw-r--  1 ashwin ashwin    677368 Oct 21 15:23 _flashmla_C.abi3.so
+-rw-rw-r--  1 ashwin ashwin      5436 Oct 21 15:23 forward_context.py
+-rw-rw-r--  1 ashwin ashwin      1915 Oct 21 15:23 __init__.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 inputs
+-rw-rw-r--  1 ashwin ashwin      8687 Oct 21 15:23 _ipex_ops.py
+-rw-rw-r--  1 ashwin ashwin      2143 Oct 21 15:23 jsontree.py
+-rw-rw-r--  1 ashwin ashwin      7339 Oct 21 15:23 logger.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 logging_utils
+-rw-rw-r--  1 ashwin ashwin      4649 Oct 21 15:23 logits_process.py
+drwxrwxr-x  5 ashwin ashwin      4096 Oct 21 15:23 lora
+drwxrwxr-x  7 ashwin ashwin      4096 Oct 21 15:23 model_executor
+-rw-rw-r--  1 ashwin ashwin  84816232 Oct 21 15:23 _moe_C.abi3.so
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 multimodal
+-rw-rw-r--  1 ashwin ashwin     19616 Oct 21 15:23 outputs.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 platforms
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 plugins
+-rw-rw-r--  1 ashwin ashwin       751 Oct 21 15:23 pooling_params.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 profiler
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 prompt_adapter
+drwxrwxr-x  2 ashwin ashwin      4096 Oct 21 15:23 __pycache__
+-rw-rw-r--  1 ashwin ashwin        65 Oct 21 15:23 py.typed
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 reasoning
+-rw-rw-r--  1 ashwin ashwin     25620 Oct 21 15:23 sampling_params.py
+-rw-rw-r--  1 ashwin ashwin     11968 Oct 21 15:23 scalar_type.py
+-rw-rw-r--  1 ashwin ashwin       432 Oct 21 15:23 scripts.py
+-rw-rw-r--  1 ashwin ashwin     59265 Oct 21 15:23 sequence.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 spec_decode
+-rw-rw-r--  1 ashwin ashwin      5996 Oct 21 15:23 test_utils.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 third_party
+-rw-rw-r--  1 ashwin ashwin      4776 Oct 21 15:23 tracing.py
+drwxrwxr-x  7 ashwin ashwin      4096 Oct 21 15:23 transformers_utils
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 triton_utils
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 usage
+-rw-rw-r--  1 ashwin ashwin     85825 Oct 21 15:23 utils.py
+drwxrwxr-x 13 ashwin ashwin      4096 Oct 21 15:23 v1
+-rw-rw-r--  1 ashwin ashwin       511 Oct 21 15:23 _version.py
+-rw-rw-r--  1 ashwin ashwin      1306 Oct 21 15:23 version.py
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 vllm_flash_attn
+drwxrwxr-x  3 ashwin ashwin      4096 Oct 21 15:23 worker
+
+(pedagogy_new) ashwin@catanzaro:~/pedagogicalRL/PedagogicalRL$ grep -nR "class LLMEngine" /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:124:class LLMEngine:
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/llm_engine.py:38:class LLMEngine:
+
+# Output of the grep model_executor command, i think it has been truncated
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py:11:from vllm.model_executor.layers.quantization.kernels.scaled_mm import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_int8.py:13:from vllm.model_executor.parameter import (BasevLLMParameter,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/compressed_tensors_w8a16_fp8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/compressed_tensors_scheme.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/compressed_tensors_w8a8_fp8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/compressed_tensors_w4a16_24.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/compressed_tensors_24.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/compressed_tensors_w8a8_int8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__pycache__/compressed_tensors_wNa16.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a16_24.py:9:from vllm.model_executor.layers.quantization.compressed_tensors.schemes import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a16_24.py:11:from vllm.model_executor.layers.quantization.gptq_marlin_24 import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a16_24.py:13:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py:8:from vllm.model_executor.layers.quantization.compressed_tensors.schemes import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py:10:from vllm.model_executor.layers.quantization.utils.marlin_utils_fp8 import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py:12:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py:14:from vllm.model_executor.parameter import (ChannelQuantScaleParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_24.py:13:from vllm.model_executor.layers.linear import (MergedColumnParallelLinear,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_24.py:15:from vllm.model_executor.layers.quantization.compressed_tensors.schemes import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_24.py:17:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_24.py:19:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_fp8.py:9:from vllm.model_executor.layers.quantization.compressed_tensors.schemes import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_fp8.py:11:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_fp8.py:14:from vllm.model_executor.parameter import (ChannelQuantScaleParameter,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/__pycache__/utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/__pycache__/compressed_tensors_moe.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/__pycache__/compressed_tensors.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/__pycache__/triton_scaled_mm.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py:16:from vllm.model_executor.layers.fused_moe import FusedMoE
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py:17:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py:19:from vllm.model_executor.layers.quantization.base_config import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py:21:from vllm.model_executor.layers.quantization.compressed_tensors.compressed_tensors_moe import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py:23:from vllm.model_executor.layers.quantization.compressed_tensors.schemes import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py:28:from vllm.model_executor.layers.quantization.compressed_tensors.utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py:31:from vllm.model_executor.layers.quantization.kv_cache import BaseKVCacheMethod
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:11:import vllm.model_executor.layers.fused_moe  # noqa
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:14:from vllm.model_executor.layers.fused_moe import (FusedMoE, FusedMoEMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:16:from vllm.model_executor.layers.quantization.compressed_tensors.schemes import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:18:from vllm.model_executor.layers.quantization.utils import replace_parameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:19:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:21:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:230:        from vllm.model_executor.layers.fused_moe import fused_experts
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe.py:464:        from vllm.model_executor.layers.fused_moe import cutlass_moe_fp8
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:15:from vllm.model_executor.layers.fused_moe import (FusedMoE, FusedMoEMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:17:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:19:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:21:from vllm.model_executor.layers.quantization.kv_cache import BaseKVCacheMethod
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:22:from vllm.model_executor.layers.quantization.utils.marlin_utils_fp8 import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:24:from vllm.model_executor.layers.quantization.utils.quant_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:26:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:31:from vllm.model_executor.parameter import (BlockQuantScaleParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:34:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:572:        from vllm.model_executor.layers.fused_moe.rocm_aiter_fused_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fp8.py:779:        from vllm.model_executor.layers.fused_moe import fused_experts
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/ipex_quant.py:7:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/ipex_quant.py:9:from vllm.model_executor.layers.quantization.awq import (AWQLinearMethod,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/ipex_quant.py:11:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/ipex_quant.py:13:from vllm.model_executor.layers.quantization.gptq import GPTQLinearMethod
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/modelopt.py:12:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/modelopt.py:14:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/modelopt.py:16:from vllm.model_executor.layers.quantization.kv_cache import BaseKVCacheMethod
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/modelopt.py:17:from vllm.model_executor.layers.quantization.utils.quant_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/modelopt.py:19:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/modelopt.py:21:from vllm.model_executor.parameter import (ModelWeightParameter,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/schema.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/gptq.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/base_config.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/kv_cache.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/marlin.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/gguf.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/qqq.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/awq.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/hqq_marlin.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/tpu_int8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/aqlm.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/awq_marlin.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/ptpc_fp8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/modelopt.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/fp8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/gptq_marlin_24.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/bitsandbytes.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/moe_wna16.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/fbgemm_fp8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/gptq_marlin.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/neuron_quant.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/awq_triton.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/experts_int8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/deepspeedfp.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__pycache__/ipex_quant.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_fp8.py:8:from vllm.model_executor.layers.quantization.quark.schemes import QuarkScheme
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_fp8.py:9:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_fp8.py:11:from vllm.model_executor.parameter import (ChannelQuantScaleParameter,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/__pycache__/quark_scheme.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/__pycache__/quark_w8a8_fp8.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/__pycache__/quark_w8a8_int8.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_int8.py:8:from vllm.model_executor.layers.quantization.kernels.scaled_mm import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_int8.py:10:from vllm.model_executor.layers.quantization.quark.schemes import QuarkScheme
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/schemes/quark_w8a8_int8.py:11:from vllm.model_executor.parameter import (BasevLLMParameter,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/__pycache__/utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/__pycache__/quark_moe.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/__pycache__/quark.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark_moe.py:7:import vllm.model_executor.layers.fused_moe  # noqa
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark_moe.py:10:from vllm.model_executor.layers.fused_moe import (FusedMoE, FusedMoEMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark_moe.py:12:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark_moe.py:14:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark_moe.py:208:        from vllm.model_executor.layers.fused_moe import fused_experts
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark.py:9:from vllm.model_executor.layers.fused_moe import FusedMoE
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark.py:10:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark.py:12:from vllm.model_executor.layers.quantization.base_config import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark.py:14:from vllm.model_executor.layers.quantization.kv_cache import BaseKVCacheMethod
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark.py:15:from vllm.model_executor.layers.quantization.quark.quark_moe import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark.py:17:from vllm.model_executor.layers.quantization.quark.schemes import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/quark/quark.py:19:from vllm.model_executor.layers.quantization.quark.utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:7:import vllm.model_executor.layers.fused_moe  # noqa
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:10:from vllm.model_executor.layers.fused_moe.layer import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:12:from vllm.model_executor.layers.linear import (LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:14:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:16:from vllm.model_executor.layers.quantization.kernels.mixed_precision import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:18:from vllm.model_executor.layers.quantization.moe_wna16 import MoeWNA16Config
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:19:from vllm.model_executor.layers.quantization.utils import replace_parameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:20:from vllm.model_executor.layers.quantization.utils.gptq_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:22:from vllm.model_executor.layers.quantization.utils.marlin_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin.py:25:from vllm.model_executor.parameter import (ChannelQuantScaleParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/marlin.py:10:from vllm.model_executor.layers.linear import LinearBase, LinearMethodBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/marlin.py:11:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/marlin.py:13:from vllm.model_executor.layers.vocab_parallel_embedding import ParallelLMHead
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/marlin.py:14:from vllm.model_executor.parameter import (BasevLLMParameter,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__pycache__/cutlass.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__pycache__/xla.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__pycache__/triton.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__pycache__/ScaledMMLinearKernel.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__pycache__/aiter.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__init__.py:6:from vllm.model_executor.layers.quantization.kernels.scaled_mm.aiter import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__init__.py:8:from vllm.model_executor.layers.quantization.kernels.scaled_mm.cutlass import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__init__.py:10:from vllm.model_executor.layers.quantization.kernels.scaled_mm.ScaledMMLinearKernel import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__init__.py:12:from vllm.model_executor.layers.quantization.kernels.scaled_mm.triton import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/__init__.py:14:from vllm.model_executor.layers.quantization.kernels.scaled_mm.xla import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/cutlass.py:8:from vllm.model_executor.layers.quantization.utils import replace_parameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/cutlass.py:9:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/xla.py:9:from vllm.model_executor.layers.quantization.utils import replace_parameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/scaled_mm/xla.py:10:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/__pycache__/__init__.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/machete.py:9:from vllm.model_executor.layers.quantization.utils.machete_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/machete.py:12:from vllm.model_executor.layers.quantization.utils.quant_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/machete.py:14:from vllm.model_executor.parameter import (BasevLLMParameter,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__pycache__/MPLinearKernel.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__pycache__/marlin.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__pycache__/exllama.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__pycache__/allspark.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__pycache__/machete.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/exllama.py:8:from vllm.model_executor.layers.quantization.utils.quant_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/exllama.py:10:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/marlin.py:8:from vllm.model_executor.layers.quantization.utils.marlin_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/marlin.py:13:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/allspark.py:8:from vllm.model_executor.layers.quantization.utils import replace_parameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/allspark.py:9:from vllm.model_executor.layers.quantization.utils.allspark_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/allspark.py:11:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__init__.py:6:from vllm.model_executor.layers.quantization.kernels.mixed_precision.allspark import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__init__.py:8:from vllm.model_executor.layers.quantization.kernels.mixed_precision.exllama import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__init__.py:10:from vllm.model_executor.layers.quantization.kernels.mixed_precision.machete import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__init__.py:12:from vllm.model_executor.layers.quantization.kernels.mixed_precision.marlin import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/__init__.py:14:from vllm.model_executor.layers.quantization.kernels.mixed_precision.MPLinearKernel import (  # noqa: E501
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kernels/mixed_precision/MPLinearKernel.py:9:from vllm.model_executor.layers.quantization.utils import replace_parameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/qqq.py:10:from vllm.model_executor.layers.linear import LinearBase, LinearMethodBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/qqq.py:11:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/qqq.py:13:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gguf.py:12:from vllm.model_executor.layers.activation import SiluAndMul
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gguf.py:13:from vllm.model_executor.layers.fused_moe.layer import (FusedMoE,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gguf.py:15:from vllm.model_executor.layers.linear import LinearBase, LinearMethodBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gguf.py:16:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gguf.py:18:from vllm.model_executor.layers.vocab_parallel_embedding import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gguf.py:20:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gguf.py:143:    from vllm.model_executor.layers.fused_moe.fused_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq.py:8:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq.py:10:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq.py:12:from vllm.model_executor.parameter import (GroupQuantScaleParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/kv_cache.py:6:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/deepspeedfp.py:9:from vllm.model_executor.layers.linear import LinearBase, LinearMethodBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/deepspeedfp.py:10:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/deepspeedfp.py:12:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/bitsandbytes.py:7:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/bitsandbytes.py:10:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/neuron_quant.py:9:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__init__.py:5:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__init__.py:51:        >>> from vllm.model_executor.layers.quantization import register_quantization_config
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__init__.py:52:        >>> from vllm.model_executor.layers.quantization import get_quantization_config
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__init__.py:53:        >>> from vllm.model_executor.layers.quantization.base_config import QuantizationConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/__init__.py:82:    from vllm.model_executor.layers.quantization.quark.quark import QuarkConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fbgemm_fp8.py:10:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fbgemm_fp8.py:12:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fbgemm_fp8.py:14:from vllm.model_executor.layers.quantization.utils.marlin_utils_fp8 import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fbgemm_fp8.py:16:from vllm.model_executor.layers.quantization.utils.quant_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fbgemm_fp8.py:18:from vllm.model_executor.layers.quantization.utils.w8a8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/fbgemm_fp8.py:20:from vllm.model_executor.parameter import (ChannelQuantScaleParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:8:import vllm.model_executor.layers.fused_moe  # noqa
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:11:from vllm.model_executor.layers.fused_moe.layer import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:13:from vllm.model_executor.layers.linear import (LinearBase, LinearMethodBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:16:from vllm.model_executor.layers.quantization.awq import (AWQConfig,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:18:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:20:from vllm.model_executor.layers.quantization.moe_wna16 import MoeWNA16Config
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:21:from vllm.model_executor.layers.quantization.utils import replace_parameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:22:from vllm.model_executor.layers.quantization.utils.marlin_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:28:from vllm.model_executor.layers.vocab_parallel_embedding import ParallelLMHead
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/awq_marlin.py:29:from vllm.model_executor.parameter import (GroupQuantScaleParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin_24.py:10:from vllm.model_executor.layers.linear import LinearBase, LinearMethodBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin_24.py:11:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq_marlin_24.py:13:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/aqlm.py:14:from vllm.model_executor.layers.linear import LinearBase, LinearMethodBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/aqlm.py:15:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/aqlm.py:17:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:8:from vllm.model_executor.layers.fused_moe.layer import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:10:from vllm.model_executor.layers.linear import (LinearBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:12:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:14:from vllm.model_executor.layers.quantization.utils.marlin_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:16:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:37:        from vllm.model_executor.layers.quantization.awq import AWQConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:38:        from vllm.model_executor.layers.quantization.awq_marlin import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:40:        from vllm.model_executor.layers.quantization.gptq_marlin import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:121:        from vllm.model_executor.layers.quantization.awq import AWQConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:137:            from vllm.model_executor.layers.quantization.awq import AWQConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:138:            from vllm.model_executor.layers.quantization.awq_marlin import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:140:            from vllm.model_executor.layers.quantization.gptq import GPTQConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:141:            from vllm.model_executor.layers.quantization.gptq_marlin import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/moe_wna16.py:299:        from vllm.model_executor.layers.fused_moe import fused_experts
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq.py:12:from vllm.model_executor.layers.linear import LinearMethodBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq.py:13:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq.py:15:from vllm.model_executor.layers.quantization.utils.gptq_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/quantization/gptq.py:17:from vllm.model_executor.parameter import (ChannelQuantScaleParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/resampler.py:43:from vllm.model_executor.layers.linear import ReplicatedLinear
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/resampler.py:44:from vllm.model_executor.layers.quantization import QuantizationConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/activation.py:12:from vllm.model_executor.custom_op import CustomOp
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/activation.py:13:from vllm.model_executor.utils import set_weight_attrs
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/mamba_ssm.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/ssd_state_passing.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/causal_conv1d.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/ssd_chunk_state.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/ssd_combined.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/ssd_bmm.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/ops/__pycache__/ssd_chunk_scan.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer.py:11:from vllm.model_executor.custom_op import CustomOp
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer.py:12:from vllm.model_executor.layers.layernorm import RMSNorm
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer.py:13:from vllm.model_executor.layers.linear import (ColumnParallelLinear,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer.py:16:from vllm.model_executor.layers.mamba.ops.causal_conv1d import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer.py:18:from vllm.model_executor.layers.mamba.ops.mamba_ssm import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer.py:20:from vllm.model_executor.models.mamba_cache import MambaCacheParams
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer.py:21:from vllm.model_executor.utils import set_weight_attrs
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/__pycache__/mamba_mixer2.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/__pycache__/mamba_mixer.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:18:from vllm.model_executor.custom_op import CustomOp
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:19:from vllm.model_executor.layers.linear import (ColumnParallelLinear,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:21:from vllm.model_executor.layers.mamba.ops.causal_conv1d import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:23:from vllm.model_executor.layers.mamba.ops.mamba_ssm import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:25:from vllm.model_executor.layers.mamba.ops.ssd_combined import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:27:from vllm.model_executor.layers.quantization import QuantizationConfig
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:28:from vllm.model_executor.model_loader.weight_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:30:from vllm.model_executor.models.mamba_cache import MambaCacheParams
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/mamba/mamba_mixer2.py:31:from vllm.model_executor.utils import set_weight_attrs
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/vocab_parallel_embedding.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/logits_processor.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/pooler.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/layernorm.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/activation.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/linear.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/spec_decode_base_sampler.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/sampler.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/resampler.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/lightning_attn.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/rotary_embedding.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/typical_acceptance_sampler.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/__pycache__/rejection_sampler.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/layernorm.py:9:from vllm.model_executor.custom_op import CustomOp
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/typical_acceptance_sampler.py:6:from vllm.model_executor.layers.spec_decode_base_sampler import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/pooler.py:13:from vllm.model_executor.pooling_metadata import (PoolingMetadata,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/logits_processor.py:13:from vllm.model_executor.layers.vocab_parallel_embedding import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/logits_processor.py:15:from vllm.model_executor.sampling_metadata import SamplingMetadata
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py:13:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py:15:from vllm.model_executor.parameter import BasevLLMParameter
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py:16:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/fused_moe.py:15:from vllm.model_executor.layers.fused_moe.deep_gemm_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/fused_moe.py:17:from vllm.model_executor.layers.fused_moe.moe_align_block_size import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/fused_moe.py:19:from vllm.model_executor.layers.fused_moe.utils import _fp8_quantize
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/fused_moe.py:792:    from vllm.model_executor.layers.fused_moe import get_config
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/layer.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/deep_gemm_moe.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/moe_torch_iterative.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/fused_marlin_moe.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/fused_moe.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/cutlass_moe.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/moe_align_block_size.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/moe_pallas.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__pycache__/rocm_aiter_fused_moe.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/utils.py:8:from vllm.model_executor.layers.quantization.utils.fp8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/fused_marlin_moe.py:8:from vllm.model_executor.layers.fused_moe.fused_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/layer.py:18:from vllm.model_executor.custom_op import CustomOp
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/layer.py:19:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/layer.py:21:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/layer.py:123:        from vllm.model_executor.layers.fused_moe.rocm_aiter_fused_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/layer.py:787:        from vllm.model_executor.layers.fused_moe.fused_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__init__.py:6:from vllm.model_executor.layers.fused_moe.layer import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__init__.py:36:    import vllm.model_executor.layers.fused_moe.fused_marlin_moe  # noqa
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__init__.py:37:    import vllm.model_executor.layers.fused_moe.fused_moe  # noqa
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__init__.py:38:    from vllm.model_executor.layers.fused_moe.cutlass_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/__init__.py:40:    from vllm.model_executor.layers.fused_moe.fused_moe import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/rocm_aiter_fused_moe.py:39:    from vllm.model_executor.layers.quantization.utils.fp8_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/deep_gemm_moe.py:10:from vllm.model_executor.layers.fused_moe.moe_align_block_size import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/fused_moe/deep_gemm_moe.py:12:from vllm.model_executor.layers.fused_moe.utils import (_fp8_perm,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/rejection_sampler.py:12:from vllm.model_executor.layers.spec_decode_base_sampler import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/rotary_embedding.py:32:from vllm.model_executor.custom_op import CustomOp
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/linear.py:18:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/linear.py:21:from vllm.model_executor.parameter import (BasevLLMParameter,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/linear.py:28:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/linear.py:745:            from vllm.model_executor.layers.quantization.fp8 import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/sampler.py:15:from vllm.model_executor.layers.utils import apply_penalties
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/layers/sampler.py:16:from vllm.model_executor.sampling_metadata import (SamplingMetadata,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/loader.py:36:from vllm.model_executor.layers.linear import (LinearBase,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/loader.py:41:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/loader.py:43:from vllm.model_executor.model_loader.tensorizer import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/loader.py:46:from vllm.model_executor.model_loader.utils import (ParamMapping,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/loader.py:50:from vllm.model_executor.model_loader.weight_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/loader.py:57:from vllm.model_executor.utils import set_weight_attrs
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/loader.py:1202:        from vllm.model_executor.models.utils import is_pp_missing_parameter
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__pycache__/utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__pycache__/neuron.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__pycache__/weight_utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__pycache__/tensorizer.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__pycache__/__init__.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__pycache__/loader.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/tensorizer.py:22:from vllm.model_executor.layers.vocab_parallel_embedding import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/tensorizer.py:277:    in vllm/model_executor/model_loader/weight_utils.py
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/tensorizer.py:465:    engine.model_executor.collective_rpc(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/utils.py:14:from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/utils.py:16:from vllm.model_executor.models import ModelRegistry
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/utils.py:17:from vllm.model_executor.models.adapters import (as_classification_model,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/weight_utils.py:26:from vllm.model_executor.layers.quantization import (QuantizationConfig,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__init__.py:6:from vllm.model_executor.model_loader.loader import (BaseModelLoader,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/__init__.py:8:from vllm.model_executor.model_loader.utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/neuron.py:13:from vllm.model_executor.layers.logits_processor import LogitsProcessor
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/neuron.py:14:from vllm.model_executor.layers.quantization import get_quantization_config
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/neuron.py:15:from vllm.model_executor.layers.sampler import Sampler, SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/model_loader/neuron.py:16:from vllm.model_executor.sampling_metadata import SamplingMetadata
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/model_executor/parameter.py:11:from vllm.model_executor.utils import _make_synced_weight_loader
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/utils.py:2309:    from vllm.model_executor.models.utils import extract_layer_index
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/entrypoints/__pycache__/llm.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/entrypoints/llm.py:32:from vllm.model_executor.guided_decoding.guided_fields import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/entrypoints/llm.py:503:        executor = self.llm_engine.model_executor
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/inputs/__pycache__/registry.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/inputs/__pycache__/preprocess.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/inputs/preprocess.py:236:            from vllm.model_executor.models.registry import _VLLM_MODELS
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/inputs/registry.py:328:        from vllm.model_executor.model_loader import get_model_architecture
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/inputs/registry.py:452:        from vllm.model_executor.model_loader import get_model_architecture
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/arg_utils.py:24:from vllm.model_executor.layers.quantization import QUANTIZATION_METHODS
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:39:from vllm.model_executor.guided_decoding import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:41:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:281:        self.model_executor = executor_class(vllm_config=vllm_config, )
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:288:            from vllm.model_executor.model_loader import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:433:            self.model_executor.determine_num_available_blocks())
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:446:        self.model_executor.initialize_cache(num_gpu_blocks, num_cpu_blocks)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:536:        if model_executor := getattr(self, "model_executor", None):
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:537:            model_executor.shutdown()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:659:        self.model_executor.stop_remote_worker_execution_loop()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1430:                outputs = self.model_executor.execute_model(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1516:            self.model_executor.stop_remote_worker_execution_loop()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1909:        return self.model_executor.add_lora(lora_request)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1912:        return self.model_executor.remove_lora(lora_id)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1915:        return self.model_executor.list_loras()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1918:        return self.model_executor.pin_lora(lora_id)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1922:        return self.model_executor.add_prompt_adapter(prompt_adapter_request)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1925:        return self.model_executor.remove_prompt_adapter(prompt_adapter_id)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1928:        return self.model_executor.list_prompt_adapters()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1931:        self.model_executor.start_profile()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1934:        self.model_executor.stop_profile()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1939:        self.model_executor.sleep(level=level)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1944:        self.model_executor.wake_up(tags)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1947:        return self.model_executor.is_sleeping
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:1952:        self.model_executor.check_health()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/llm_engine.py:2132:        return self.model_executor.collective_rpc(method, timeout, args,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/__pycache__/protocol.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/__pycache__/async_llm_engine.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/__pycache__/arg_utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/__pycache__/llm_engine.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/protocol.py:15:from vllm.model_executor.layers.sampler import SamplerOutput
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/multiprocessing/__pycache__/client.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/multiprocessing/client.py:45:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/async_llm_engine.py:28:from vllm.model_executor.guided_decoding import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/async_llm_engine.py:30:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/async_llm_engine.py:356:            outputs = await self.model_executor.execute_model_async(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/async_llm_engine.py:423:        await self.model_executor.stop_remote_worker_execution_loop_async()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/async_llm_engine.py:531:        self.model_executor.check_health()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/output_processor/util.py:7:from vllm.model_executor.layers.sampler import SamplerOutput
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/engine/output_processor/__pycache__/util.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/__init__.py:18:from vllm.model_executor.models import ModelRegistry
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/multi_step_worker.py:9:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/multi_step_worker.py:10:from vllm.model_executor.model_loader.weight_utils import default_weight_loader
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/proposer_worker_base.py:6:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/smaller_tp_proposer_worker.py:12:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/smaller_tp_proposer_worker.py:13:from vllm.model_executor.model_loader.weight_utils import default_weight_loader
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/util.py:9:from vllm.model_executor.layers.sampler import SamplerOutput
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/metrics.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/spec_decode_worker.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/mlp_speculator_worker.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/draft_model_runner.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/multi_step_worker.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/proposer_worker_base.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/top1_proposer.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/batch_expansion.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/medusa_worker.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/util.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/smaller_tp_proposer_worker.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/__pycache__/ngram_worker.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/medusa_worker.py:8:from vllm.model_executor import SamplingMetadata
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/medusa_worker.py:9:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/top1_proposer.py:7:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/mlp_speculator_worker.py:7:from vllm.model_executor import SamplingMetadata
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/mlp_speculator_worker.py:8:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/batch_expansion.py:10:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/metrics.py:9:from vllm.model_executor.layers.spec_decode_base_sampler import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/ngram_worker.py:10:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/spec_decode_worker.py:17:from vllm.model_executor.layers.rejection_sampler import RejectionSampler
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/spec_decode_worker.py:18:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/spec_decode_worker.py:19:from vllm.model_executor.layers.spec_decode_base_sampler import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/spec_decode_worker.py:21:from vllm.model_executor.layers.typical_acceptance_sampler import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/spec_decode/draft_model_runner.py:8:from vllm.model_executor.layers.sampler import SamplerOutput
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/__pycache__/models.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/__pycache__/utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/__pycache__/layers.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/utils.py:32:from vllm.model_executor.layers.linear import LinearBase
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/utils.py:34:from vllm.model_executor.layers.logits_processor import LogitsProcessor
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/utils.py:35:from vllm.model_executor.layers.vocab_parallel_embedding import ParallelLMHead
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/utils.py:36:from vllm.model_executor.models.utils import WeightsMapper
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/models.py:32:from vllm.model_executor.models import SupportsLoRA, supports_multimodal
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/models.py:33:from vllm.model_executor.models.interfaces import is_pooling_model
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/models.py:34:from vllm.model_executor.models.module_mapping import MultiModelKeys
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/models.py:35:from vllm.model_executor.models.utils import PPMissingLayer, WeightsMapper
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/layers.py:22:from vllm.model_executor.layers.linear import (ColumnParallelLinear,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/layers.py:29:from vllm.model_executor.layers.logits_processor import LogitsProcessor
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/layers.py:30:from vllm.model_executor.layers.rotary_embedding import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/lora/layers.py:32:from vllm.model_executor.layers.vocab_parallel_embedding import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/_custom_ops.py:233:        from vllm.model_executor.layers.quantization.awq_triton import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/_custom_ops.py:243:        from vllm.model_executor.layers.quantization.awq_triton import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/_custom_ops.py:550:            "vllm.model_executor.layers.quantization.compressed_tensors."
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/attention/backends/mla/__pycache__/common.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/attention/backends/mla/common.py:200:from vllm.model_executor.layers.linear import (ColumnParallelLinear,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/attention/backends/mla/common.py:203:from vllm.model_executor.layers.rotary_embedding import RotaryEmbedding
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/sample/ops/__pycache__/penalties.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/sample/ops/penalties.py:5:from vllm.model_executor.layers.utils import apply_penalties
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/__pycache__/utils.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/tpu_model_runner.py:21:from vllm.model_executor.model_loader import get_model
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/tpu_model_runner.py:750:                "vllm.model_executor.layers.vocab_parallel_embedding."
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py:20:from vllm.model_executor import set_random_seed
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py:278:        from vllm.model_executor.model_loader.loader import ShardedStateLoader
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/tpu_worker.py:18:from vllm.model_executor import set_random_seed
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/__pycache__/utils.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/__pycache__/gpu_worker.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/__pycache__/gpu_model_runner.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/__pycache__/lora_model_runner_mixin.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/__pycache__/tpu_model_runner.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/__pycache__/tpu_worker.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/lora_model_runner_mixin.py:16:from vllm.model_executor.models import supports_lora, supports_multimodal
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/utils.py:11:    :meth:`vllm.model_executor.models.SupportsMultiModal.get_multimodal_embeddings`.
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py:19:from vllm.model_executor.layers.fused_moe import FusedMoE
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py:20:from vllm.model_executor.layers.rotary_embedding import MRotaryEmbedding
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py:21:from vllm.model_executor.model_loader import get_model
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/worker/gpu_model_runner.py:76:        from vllm.model_executor.models.utils import set_cpu_offload_max_bytes
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/utils.py:14:from vllm.model_executor.models.utils import extract_layer_index
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/llm_engine.py:100:            self.model_executor = self.engine_core.engine_core.model_executor  # type: ignore
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:67:        self.model_executor = executor_class(vllm_config)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:115:        self.batch_queue_size = self.model_executor.max_concurrent_batches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:128:        kv_cache_specs = self.model_executor.get_kv_cache_specs()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:132:        available_gpu_memory = self.model_executor.determine_available_memory()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:159:        self.model_executor.initialize_from_config(kv_cache_configs)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:206:        output = self.model_executor.execute_model(scheduler_output)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:236:                future = self.model_executor.execute_model(scheduler_output)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:256:        self.model_executor.shutdown()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:259:        self.model_executor.profile(is_start)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:265:        self.model_executor.sleep(level)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:268:        self.model_executor.wake_up(tags)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:271:        return self.model_executor.is_sleeping
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:274:        self.model_executor.collective_rpc("execute_dummy_batch")
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:277:        return self.model_executor.add_lora(lora_request)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:280:        return self.model_executor.remove_lora(lora_id)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:283:        return self.model_executor.list_loras()
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:286:        return self.model_executor.pin_lora(lora_id)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:294:        self.model_executor.save_sharded_state(path=path,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py:303:        return self.model_executor.collective_rpc(method, timeout, args,
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/__pycache__/core.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/__pycache__/llm_engine.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/config.py:29:from vllm.model_executor.layers.quantization import (QUANTIZATION_METHODS,
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/config.py:31:from vllm.model_executor.models import ModelRegistry
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/config.py:50:    from vllm.model_executor.layers.quantization.base_config import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/config.py:52:    from vllm.model_executor.model_loader.loader import BaseModelLoader
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/config.py:2563:    :class:`vllm.model_executor.layers.pooler.PoolingType`.
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/config.py:3517:            from vllm.model_executor.model_loader.weight_utils import (
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/executor/mp_distributed_executor.py:14:from vllm.model_executor.layers.sampler import SamplerOutput
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/executor/executor_base.py:16:from vllm.model_executor.layers.sampler import SamplerOutput
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/executor/__pycache__/executor_base.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/executor/__pycache__/mp_distributed_executor.cpython-311.pyc: binary file matches
+grep: /home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/executor/__pycache__/ray_distributed_executor.cpython-311.pyc: binary file matches
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/executor/ray_distributed_executor.py:20:from vllm.model_executor.layers.sampler import SamplerOutput

@@ -1,0 +1,560 @@
+Fetching 14 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 14/14 [00:00<00:00, 30937.96it/s]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:38:11 [__init__.py:239] Automatically detected platform cuda.
+Worker on GPUs [0, 1, 2, 3] initializing for task 'generate'...
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-03 17:38:22 [config.py:1600] Defaulting to use mp for distributed inference
+INFO 11-03 17:38:22 [config.py:1780] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 11-03 17:38:22 [cuda.py:96] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:38:28 [__init__.py:239] Automatically detected platform cuda.
+INFO 11-03 17:38:31 [core.py:61] Initializing a V1 LLM engine (v0.8.3) with config: model='Qwen/Qwen2.5-7B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=12000, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=4, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='xgrammar', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=Qwen/Qwen2.5-7B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=False, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+WARNING 11-03 17:38:31 [multiproc_worker_utils.py:306] Reducing Torch parallelism from 48 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 11-03 17:38:31 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0, 1, 2, 3], buffer_handle=(4, 10485760, 10, 'psm_e490ceb3'), local_subscribe_addr='ipc:///tmp/0ce75e9e-8ee4-4a7c-93cf-9fa3ffd60389', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:38:35 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:38:38 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x72379d472490>
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:38:38 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_2b697120'), local_subscribe_addr='ipc:///tmp/a961379c-628b-48e2-b0ea-669498337ab1', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:38:43 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:38:46 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x705d1ed195d0>
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:38:46 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_03d27e2e'), local_subscribe_addr='ipc:///tmp/23c262ef-5fc6-4fc0-b6de-22ffccf73c10', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:38:51 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:38:54 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x71d1bbcd3710>
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:38:54 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_b3c859bd'), local_subscribe_addr='ipc:///tmp/4b4c40f5-2d3f-40d5-8856-2e622e6e1e10', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:38:58 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:39:01 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7311e55c39d0>
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:01 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_b22a1b35'), local_subscribe_addr='ipc:///tmp/6ea9e03a-f6a7-4d3f-96ca-7d8026c9c1c4', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:02 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:02 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:02 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:02 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:02 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:02 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:02 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:02 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=1 pid=3314967) WARNING 11-03 17:39:02 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=2 pid=3315113) WARNING 11-03 17:39:02 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=3 pid=3315272) WARNING 11-03 17:39:02 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=0 pid=3314841) WARNING 11-03 17:39:02 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:02 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[1, 2, 3], buffer_handle=(3, 4194304, 6, 'psm_c03c51b4'), local_subscribe_addr='ipc:///tmp/68fc9c63-fc16-4b9c-a516-4670a294922a', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:02 [parallel_state.py:957] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 0
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:02 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:02 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-7B-Instruct...
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:02 [parallel_state.py:957] rank 1 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 1
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:02 [parallel_state.py:957] rank 3 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 3
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:02 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:02 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:02 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-7B-Instruct...
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:02 [parallel_state.py:957] rank 2 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 2
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:02 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:02 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-7B-Instruct...
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:02 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-7B-Instruct...
+(VllmWorker rank=0 pid=3314841) WARNING 11-03 17:39:02 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=1 pid=3314967) WARNING 11-03 17:39:02 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=2 pid=3315113) WARNING 11-03 17:39:02 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=3 pid=3315272) WARNING 11-03 17:39:02 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:03 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:03 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:03 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:03 [weight_utils.py:265] Using model weights format ['*.safetensors']
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:00<00:01,  2.78it/s]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:00<00:00,  2.41it/s]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:01<00:00,  2.48it/s]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:01<00:00,  2.56it/s]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:01<00:00,  2.54it/s]
+(VllmWorker rank=0 pid=3314841) 
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:05 [loader.py:447] Loading weights took 1.65 seconds
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:05 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 2.966068 seconds
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:05 [loader.py:447] Loading weights took 1.49 seconds
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:06 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 3.300670 seconds
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:06 [loader.py:447] Loading weights took 1.74 seconds
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:06 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 4.063002 seconds
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:07 [loader.py:447] Loading weights took 1.52 seconds
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:07 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 4.383948 seconds
+INFO 11-03 17:39:09 [kv_cache_utils.py:578] GPU KV cache size: 799,968 tokens
+INFO 11-03 17:39:09 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 66.66x
+INFO 11-03 17:39:09 [kv_cache_utils.py:578] GPU KV cache size: 864,080 tokens
+INFO 11-03 17:39:09 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 72.01x
+INFO 11-03 17:39:09 [kv_cache_utils.py:578] GPU KV cache size: 865,248 tokens
+INFO 11-03 17:39:09 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 72.10x
+INFO 11-03 17:39:09 [kv_cache_utils.py:578] GPU KV cache size: 816,496 tokens
+INFO 11-03 17:39:09 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 68.04x
+INFO 11-03 17:39:09 [core.py:162] init engine (profile, create kv cache, warmup model) took 2.37 seconds
+INFO 11-03 17:39:09 [block_pool.py:264] Successfully reset prefix cache
+(VllmWorker rank=3 pid=3315272) INFO 11-03 17:39:15 [gpu_worker.py:81] Sleep mode freed 15.22 GiB memory, 1.41 GiB memory is still in use.
+(VllmWorker rank=2 pid=3315113) INFO 11-03 17:39:15 [gpu_worker.py:81] Sleep mode freed 15.88 GiB memory, 0.76 GiB memory is still in use.
+(VllmWorker rank=1 pid=3314967) INFO 11-03 17:39:15 [gpu_worker.py:81] Sleep mode freed 15.82 GiB memory, 0.77 GiB memory is still in use.
+(VllmWorker rank=0 pid=3314841) INFO 11-03 17:39:15 [gpu_worker.py:81] Sleep mode freed 15.00 GiB memory, 1.63 GiB memory is still in use.
+INFO 11-03 17:39:15 [executor_base.py:210] It took 5.502270 seconds to fall asleep.
+INFO 11-03 17:39:15 [block_pool.py:264] Successfully reset prefix cache
+WARNING 11-03 17:39:15 [executor_base.py:203] Executor is already sleeping.
+2025-11-03 17:39:15,372 | rank:0 | gpu_logger | INFO | GPU0: 2257.1/49140.0 MB (4.6%) | RAM: 81.3/251.4 GB (32.3%) | All workers are now asleep.
+2025-11-03 17:39:15,373 | rank:0 | gpu_logger | INFO | GPU0: 2257.1/49140.0 MB (4.6%) | RAM: 81.3/251.4 GB (32.3%) | Total GPUs: 4, using 4 per instance
+Fetching 11 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 11/11 [00:00<00:00, 27155.59it/s]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:39:20 [__init__.py:239] Automatically detected platform cuda.
+Worker on GPUs [0, 1, 2, 3] initializing for task 'generate'...
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-03 17:39:33 [config.py:1600] Defaulting to use mp for distributed inference
+INFO 11-03 17:39:33 [config.py:1780] Chunked prefill is enabled with max_num_batched_tokens=8192.
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:39:40 [__init__.py:239] Automatically detected platform cuda.
+INFO 11-03 17:39:43 [core.py:61] Initializing a V1 LLM engine (v0.8.3) with config: model='RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8', speculative_config=None, tokenizer='RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=12000, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=4, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=compressed-tensors, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='xgrammar', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=False, chunked_prefill_enabled=True, use_async_output_proc=True, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"level":3,"custom_ops":["none"],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"use_inductor":true,"compile_sizes":[],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"max_capture_size":512}
+WARNING 11-03 17:39:43 [multiproc_worker_utils.py:306] Reducing Torch parallelism from 48 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 11-03 17:39:43 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0, 1, 2, 3], buffer_handle=(4, 10485760, 10, 'psm_65a3b0f1'), local_subscribe_addr='ipc:///tmp/affad456-c5bc-4ca3-8925-db8e1c46bd0d', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:39:48 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:39:51 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7c099dea51d0>
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:39:51 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_9995a72c'), local_subscribe_addr='ipc:///tmp/45a5614a-6160-4b45-93f4-d727e9d9161f', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:39:55 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:39:58 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7caa44234f10>
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:39:58 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_bc466f14'), local_subscribe_addr='ipc:///tmp/d2b8d5e5-2748-4f81-b264-5b72adc84a93', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:40:03 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:40:06 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7d315d2b79d0>
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:06 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_52e6b8f6'), local_subscribe_addr='ipc:///tmp/ed37aab8-5088-4503-b1a4-275a704cfb4c', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:40:10 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:40:13 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x78865e3647d0>
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:13 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_37767fa4'), local_subscribe_addr='ipc:///tmp/70432d9b-9ad0-45c2-ad06-35562c21b079', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:14 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:14 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:14 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:14 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:14 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:14 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:14 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:14 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=3 pid=3317635) WARNING 11-03 17:40:14 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=2 pid=3317142) WARNING 11-03 17:40:14 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=0 pid=3316827) WARNING 11-03 17:40:14 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=1 pid=3317007) WARNING 11-03 17:40:14 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:14 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[1, 2, 3], buffer_handle=(3, 4194304, 6, 'psm_b9f0fc2d'), local_subscribe_addr='ipc:///tmp/d9825779-6a5b-459a-a747-4f55fcaab1f5', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:14 [parallel_state.py:957] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 0
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:14 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:14 [gpu_model_runner.py:1258] Starting to load model RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8...
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:14 [parallel_state.py:957] rank 2 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 2
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:14 [parallel_state.py:957] rank 3 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 3
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:14 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:14 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:14 [parallel_state.py:957] rank 1 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 1
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:14 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:14 [gpu_model_runner.py:1258] Starting to load model RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8...
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:14 [gpu_model_runner.py:1258] Starting to load model RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8...
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:14 [gpu_model_runner.py:1258] Starting to load model RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8...
+(VllmWorker rank=0 pid=3316827) WARNING 11-03 17:40:14 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=2 pid=3317142) WARNING 11-03 17:40:14 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=3 pid=3317635) WARNING 11-03 17:40:14 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=1 pid=3317007) WARNING 11-03 17:40:14 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:15 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:15 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:15 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:16 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:17 [loader.py:447] Loading weights took 0.86 seconds
+(VllmWorker rank=3 pid=3317635) WARNING 11-03 17:40:17 [marlin_utils_fp8.py:54] Your GPU does not have native support for FP8 computation but FP8 quantization is being used. Weight-only FP8 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:17 [gpu_model_runner.py:1273] Model loading took 2.1477 GiB and 2.464771 seconds
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:17 [loader.py:447] Loading weights took 0.91 seconds
+(VllmWorker rank=1 pid=3317007) WARNING 11-03 17:40:17 [marlin_utils_fp8.py:54] Your GPU does not have native support for FP8 computation but FP8 quantization is being used. Weight-only FP8 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  2.68it/s]
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:18 [gpu_model_runner.py:1273] Model loading took 2.1477 GiB and 3.189315 seconds
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  2.71it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  2.71it/s]
+(VllmWorker rank=0 pid=3316827) 
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:18 [loader.py:447] Loading weights took 0.83 seconds
+(VllmWorker rank=0 pid=3316827) WARNING 11-03 17:40:18 [marlin_utils_fp8.py:54] Your GPU does not have native support for FP8 computation but FP8 quantization is being used. Weight-only FP8 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:18 [gpu_model_runner.py:1273] Model loading took 2.1477 GiB and 3.790993 seconds
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:18 [weight_utils.py:281] Time spent downloading weights for RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8: 1.469958 seconds
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:20 [loader.py:447] Loading weights took 0.89 seconds
+(VllmWorker rank=2 pid=3317142) WARNING 11-03 17:40:20 [marlin_utils_fp8.py:54] Your GPU does not have native support for FP8 computation but FP8 quantization is being used. Weight-only FP8 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:20 [gpu_model_runner.py:1273] Model loading took 2.1477 GiB and 5.580557 seconds
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:28 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/f158323267/rank_3_0 for vLLM's torch.compile
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:28 [backends.py:426] Dynamo bytecode transform time: 7.72 s
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:28 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/f158323267/rank_1_0 for vLLM's torch.compile
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:28 [backends.py:426] Dynamo bytecode transform time: 7.80 s
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:28 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/f158323267/rank_0_0 for vLLM's torch.compile
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:28 [backends.py:426] Dynamo bytecode transform time: 8.00 s
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:28 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/f158323267/rank_2_0 for vLLM's torch.compile
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:28 [backends.py:426] Dynamo bytecode transform time: 8.13 s
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:28 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:28 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:29 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:29 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:40:35 [monitor.py:33] torch.compile takes 8.00 s in total
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:40:35 [monitor.py:33] torch.compile takes 7.72 s in total
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:40:35 [monitor.py:33] torch.compile takes 7.80 s in total
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:40:35 [monitor.py:33] torch.compile takes 8.13 s in total
+INFO 11-03 17:40:37 [kv_cache_utils.py:578] GPU KV cache size: 378,336 tokens
+INFO 11-03 17:40:37 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 31.53x
+INFO 11-03 17:40:37 [kv_cache_utils.py:578] GPU KV cache size: 404,912 tokens
+INFO 11-03 17:40:37 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 33.74x
+INFO 11-03 17:40:37 [kv_cache_utils.py:578] GPU KV cache size: 405,424 tokens
+INFO 11-03 17:40:37 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 33.79x
+INFO 11-03 17:40:37 [kv_cache_utils.py:578] GPU KV cache size: 387,552 tokens
+INFO 11-03 17:40:37 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 32.30x
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:41:06 [gpu_model_runner.py:1608] Graph capturing finished in 29 secs, took 1.12 GiB
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:41:06 [gpu_model_runner.py:1608] Graph capturing finished in 29 secs, took 1.12 GiB
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:41:06 [gpu_model_runner.py:1608] Graph capturing finished in 29 secs, took 1.12 GiB
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:41:06 [gpu_model_runner.py:1608] Graph capturing finished in 29 secs, took 1.12 GiB
+INFO 11-03 17:41:06 [core.py:162] init engine (profile, create kv cache, warmup model) took 46.13 seconds
+INFO 11-03 17:41:06 [block_pool.py:264] Successfully reset prefix cache
+(VllmWorker rank=3 pid=3317635) INFO 11-03 17:41:09 [gpu_worker.py:81] Sleep mode freed 14.62 GiB memory, 3.17 GiB memory is still in use.
+(VllmWorker rank=0 pid=3316827) INFO 11-03 17:41:09 [gpu_worker.py:81] Sleep mode freed 14.30 GiB memory, 3.45 GiB memory is still in use.
+(VllmWorker rank=1 pid=3317007) INFO 11-03 17:41:09 [gpu_worker.py:81] Sleep mode freed 15.14 GiB memory, 2.61 GiB memory is still in use.
+(VllmWorker rank=2 pid=3317142) INFO 11-03 17:41:09 [gpu_worker.py:81] Sleep mode freed 15.14 GiB memory, 2.60 GiB memory is still in use.
+INFO 11-03 17:41:09 [executor_base.py:210] It took 2.481708 seconds to fall asleep.
+INFO 11-03 17:41:09 [block_pool.py:264] Successfully reset prefix cache
+WARNING 11-03 17:41:09 [executor_base.py:203] Executor is already sleeping.
+2025-11-03 17:41:09,386 | rank:0 | gpu_logger | INFO | GPU0: 4124.4/49140.0 MB (8.4%) | RAM: 101.4/251.4 GB (40.3%) | All workers are now asleep.
+2025-11-03 17:41:09,387 | rank:0 | gpu_logger | INFO | GPU0: 4124.4/49140.0 MB (8.4%) | RAM: 101.4/251.4 GB (40.3%) | Total GPUs: 4, using 4 per instance
+Fetching 13 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 13/13 [00:00<00:00, 14053.08it/s]
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:41:14 [__init__.py:239] Automatically detected platform cuda.
+Worker on GPUs [0, 1, 2, 3] initializing for task 'generate'...
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-03 17:41:25 [awq_marlin.py:114] The model is convertible to awq_marlin during runtime. Using awq_marlin kernel.
+INFO 11-03 17:41:25 [config.py:1600] Defaulting to use mp for distributed inference
+INFO 11-03 17:41:25 [config.py:1780] Chunked prefill is enabled with max_num_batched_tokens=8192.
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:41:31 [__init__.py:239] Automatically detected platform cuda.
+INFO 11-03 17:41:34 [core.py:61] Initializing a V1 LLM engine (v0.8.3) with config: model='Qwen/Qwen2.5-14B-Instruct-AWQ', speculative_config=None, tokenizer='Qwen/Qwen2.5-14B-Instruct-AWQ', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.float16, max_seq_len=12000, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=4, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=awq_marlin, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='xgrammar', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=Qwen/Qwen2.5-14B-Instruct-AWQ, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=False, chunked_prefill_enabled=True, use_async_output_proc=True, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"level":3,"custom_ops":["none"],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"use_inductor":true,"compile_sizes":[],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"max_capture_size":512}
+WARNING 11-03 17:41:34 [multiproc_worker_utils.py:306] Reducing Torch parallelism from 48 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 11-03 17:41:34 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0, 1, 2, 3], buffer_handle=(4, 10485760, 10, 'psm_b3836def'), local_subscribe_addr='ipc:///tmp/45351dc2-42e1-4100-b265-08cc5d13155d', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:41:39 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:41:42 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7a91cb99a290>
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:41:42 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_815dd871'), local_subscribe_addr='ipc:///tmp/87e89fc4-d4cc-49f1-b8dc-d1c6d6e18f8d', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:41:46 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:41:49 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x714951d30a50>
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:41:49 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_f69d0f0e'), local_subscribe_addr='ipc:///tmp/8f8f04bd-4dbc-41a4-9c0f-39c68dc50cc3', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:41:54 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:41:57 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7e3db1aed450>
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:41:57 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_ae732dab'), local_subscribe_addr='ipc:///tmp/9f90d0d0-3c7b-432c-8a65-206f56a0962e', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 17:42:02 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 17:42:05 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7e6e4b53a4d0>
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:05 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_3269de13'), local_subscribe_addr='ipc:///tmp/a471944c-3790-4d77-8361-f82e3c87effa', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:05 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:05 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:05 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:05 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:05 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:05 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:05 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:05 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=0 pid=3319782) WARNING 11-03 17:42:05 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=3 pid=3320842) WARNING 11-03 17:42:05 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=2 pid=3320595) WARNING 11-03 17:42:05 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=1 pid=3319946) WARNING 11-03 17:42:05 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:05 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[1, 2, 3], buffer_handle=(3, 4194304, 6, 'psm_2b003862'), local_subscribe_addr='ipc:///tmp/4aed367f-10ed-4db0-a417-1343cec7085e', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:05 [parallel_state.py:957] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 0
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:05 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:05 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-14B-Instruct-AWQ...
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:05 [parallel_state.py:957] rank 3 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 3
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:05 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:05 [parallel_state.py:957] rank 1 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 1
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:05 [parallel_state.py:957] rank 2 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 2
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:05 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:05 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:05 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-14B-Instruct-AWQ...
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:05 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-14B-Instruct-AWQ...
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:05 [gpu_model_runner.py:1258] Starting to load model Qwen/Qwen2.5-14B-Instruct-AWQ...
+(VllmWorker rank=0 pid=3319782) WARNING 11-03 17:42:06 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=3 pid=3320842) WARNING 11-03 17:42:06 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=1 pid=3319946) WARNING 11-03 17:42:06 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=2 pid=3320595) WARNING 11-03 17:42:06 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:06 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:06 [weight_utils.py:265] Using model weights format ['*.safetensors']
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  33% Completed | 1/3 [00:00<00:00,  2.34it/s]
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:00<00:00,  3.18it/s]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:00<00:00,  3.12it/s]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:00<00:00,  3.03it/s]
+(VllmWorker rank=0 pid=3319782) 
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:08 [loader.py:447] Loading weights took 1.10 seconds
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:09 [gpu_model_runner.py:1273] Model loading took 2.3420 GiB and 3.121067 seconds
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:09 [loader.py:447] Loading weights took 1.11 seconds
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:10 [gpu_model_runner.py:1273] Model loading took 2.3420 GiB and 3.815069 seconds
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:16 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:22 [weight_utils.py:281] Time spent downloading weights for Qwen/Qwen2.5-14B-Instruct-AWQ: 5.246438 seconds
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:23 [loader.py:447] Loading weights took 1.11 seconds
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:24 [gpu_model_runner.py:1273] Model loading took 2.3420 GiB and 17.963785 seconds
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:26 [weight_utils.py:265] Using model weights format ['*.safetensors']
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:29 [loader.py:447] Loading weights took 2.39 seconds
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:31 [gpu_model_runner.py:1273] Model loading took 2.3420 GiB and 25.679762 seconds
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:43 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/ea9dbf0bb6/rank_2_0 for vLLM's torch.compile
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:43 [backends.py:426] Dynamo bytecode transform time: 11.71 s
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:43 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/ea9dbf0bb6/rank_1_0 for vLLM's torch.compile
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:43 [backends.py:426] Dynamo bytecode transform time: 11.79 s
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:43 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/ea9dbf0bb6/rank_0_0 for vLLM's torch.compile
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:43 [backends.py:426] Dynamo bytecode transform time: 11.97 s
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:44 [backends.py:416] Using cache directory: /home/ashwin/.cache/vllm/torch_compile_cache/ea9dbf0bb6/rank_3_0 for vLLM's torch.compile
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:44 [backends.py:426] Dynamo bytecode transform time: 12.09 s
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:44 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:44 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:44 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:44 [backends.py:115] Directly load the compiled graph for shape None from the cache
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:42:57 [monitor.py:33] torch.compile takes 12.09 s in total
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:42:57 [monitor.py:33] torch.compile takes 11.71 s in total
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:42:57 [monitor.py:33] torch.compile takes 11.97 s in total
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:42:57 [monitor.py:33] torch.compile takes 11.79 s in total
+INFO 11-03 17:42:59 [kv_cache_utils.py:578] GPU KV cache size: 207,280 tokens
+INFO 11-03 17:42:59 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 17.27x
+INFO 11-03 17:42:59 [kv_cache_utils.py:578] GPU KV cache size: 152,352 tokens
+INFO 11-03 17:42:59 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 12.70x
+INFO 11-03 17:42:59 [kv_cache_utils.py:578] GPU KV cache size: 225,600 tokens
+INFO 11-03 17:42:59 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 18.80x
+INFO 11-03 17:42:59 [kv_cache_utils.py:578] GPU KV cache size: 214,784 tokens
+INFO 11-03 17:42:59 [kv_cache_utils.py:581] Maximum concurrency for 12,000 tokens per request: 17.90x
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:43:46 [gpu_model_runner.py:1608] Graph capturing finished in 47 secs, took 1.70 GiB
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:43:46 [gpu_model_runner.py:1608] Graph capturing finished in 47 secs, took 1.70 GiB
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:43:46 [gpu_model_runner.py:1608] Graph capturing finished in 47 secs, took 1.70 GiB
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:43:46 [gpu_model_runner.py:1608] Graph capturing finished in 47 secs, took 17.58 GiB
+INFO 11-03 17:43:46 [core.py:162] init engine (profile, create kv cache, warmup model) took 74.37 seconds
+INFO 11-03 17:43:46 [block_pool.py:264] Successfully reset prefix cache
+(VllmWorker rank=1 pid=3319946) INFO 11-03 17:43:49 [gpu_worker.py:81] Sleep mode freed 10.00 GiB memory, 8.38 GiB memory is still in use.
+(VllmWorker rank=0 pid=3319782) INFO 11-03 17:43:49 [gpu_worker.py:81] Sleep mode freed 12.53 GiB memory, 5.86 GiB memory is still in use.
+(VllmWorker rank=2 pid=3320595) INFO 11-03 17:43:49 [gpu_worker.py:81] Sleep mode freed 13.37 GiB memory, 20.91 GiB memory is still in use.
+(VllmWorker rank=3 pid=3320842) INFO 11-03 17:43:49 [gpu_worker.py:81] Sleep mode freed 12.81 GiB memory, 5.52 GiB memory is still in use.
+INFO 11-03 17:43:49 [executor_base.py:210] It took 3.444642 seconds to fall asleep.
+2025-11-03 17:43:49,917 | rank:0 | gpu_logger | INFO | GPU0: 6593.8/49140.0 MB (13.4%) | RAM: 130.1/251.4 GB (51.8%) | All workers are now asleep.
+INFO:     Started server process [3313594]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:44337 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53164 - "HEAD /sample_conversations HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:60326 - "HEAD / HTTP/1.1" 404 Not Found
+Initializing conversations: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████| 64/64 [00:11<00:00,  5.57it/s]
+[2025-11-03 18:00:49,577][src.classroom][INFO] - ==========Executing turn 1: Teacher==========
+2025-11-03 18:00:49,577 | rank:0 | gpu_logger | INFO | GPU0: 27615.1/49140.0 MB (56.2%) | RAM: 136.5/251.4 GB (54.3%) | New checkpoint 0 detected (was None); reloading workers.
+2025-11-03 18:00:49,577 | rank:0 | gpu_logger | INFO | GPU0: 27615.1/49140.0 MB (56.2%) | RAM: 136.5/251.4 GB (54.3%) | Reload: switching model_path to checkpoints/policy/checkpoint-0
+Process SpawnProcess-1:
+Traceback (most recent call last):
+  File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/ashwin/pedagogicalRL/PedagogicalRL/src/vllm/data_parallel_vllm.py", line 337, in _worker_loop
+    del llm.llm_engine.model_executor
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMEngine' object has no attribute 'model_executor'
+2025-11-03 18:00:59,208 | rank:0 | gpu_logger | INFO | GPU0: 26903.8/49140.0 MB (54.7%) | RAM: 100.3/251.4 GB (39.9%) | Cleaned up all resources
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 18:01:04 [__init__.py:239] Automatically detected platform cuda.
+Worker on GPUs [0, 1, 2, 3] initializing for task 'generate'...
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-03 18:01:14 [config.py:1600] Defaulting to use mp for distributed inference
+INFO 11-03 18:01:14 [config.py:1780] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 11-03 18:01:14 [cuda.py:96] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 18:01:20 [__init__.py:239] Automatically detected platform cuda.
+INFO 11-03 18:01:23 [core.py:61] Initializing a V1 LLM engine (v0.8.3) with config: model='checkpoints/policy/checkpoint-0', speculative_config=None, tokenizer='checkpoints/policy/checkpoint-0', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=12000, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=4, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='xgrammar', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=checkpoints/policy/checkpoint-0, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=False, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+WARNING 11-03 18:01:23 [multiproc_worker_utils.py:306] Reducing Torch parallelism from 48 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 11-03 18:01:23 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0, 1, 2, 3], buffer_handle=(4, 10485760, 10, 'psm_2610b718'), local_subscribe_addr='ipc:///tmp/30ad16bd-e04b-4e5a-b8f2-df4079d116da', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 18:01:27 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 18:01:30 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x74554a85b4d0>
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:30 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_f09be5ff'), local_subscribe_addr='ipc:///tmp/f74d0f9a-323a-4c0b-bfe3-72c7f652b370', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 18:01:35 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 18:01:39 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7348e5844790>
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:39 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_f77ecbf0'), local_subscribe_addr='ipc:///tmp/6c413f7e-944f-422e-8a80-7af88e8e04b9', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 18:01:43 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 18:01:46 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7c68addd8b90>
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:46 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_003a04c8'), local_subscribe_addr='ipc:///tmp/19d14e00-c090-4f4b-9500-d56f2c89197d', remote_subscribe_addr=None, remote_addr_ipv6=False)
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-03 18:01:51 [__init__.py:239] Automatically detected platform cuda.
+WARNING 11-03 18:01:54 [utils.py:2413] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x772ae8461650>
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:54 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_f6491afb'), local_subscribe_addr='ipc:///tmp/ad9f17a4-19e9-4257-ba8f-91a264e35d2e', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:54 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:54 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:54 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:54 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:54 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:54 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:54 [utils.py:990] Found nccl from library libnccl.so.2
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:54 [pynccl.py:69] vLLM is using nccl==2.21.5
+(VllmWorker rank=0 pid=3345206) WARNING 11-03 18:01:55 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=3 pid=3345762) WARNING 11-03 18:01:55 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=2 pid=3345570) WARNING 11-03 18:01:55 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=1 pid=3345378) WARNING 11-03 18:01:55 [custom_all_reduce.py:136] Custom allreduce is disabled because it's not supported on more than two PCIe-only GPUs. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:55 [shm_broadcast.py:264] vLLM message queue communication handle: Handle(local_reader_ranks=[1, 2, 3], buffer_handle=(3, 4194304, 6, 'psm_f9717ab8'), local_subscribe_addr='ipc:///tmp/bbd2e4fa-a6df-4e31-bbc4-21fd0a74c9e5', remote_subscribe_addr=None, remote_addr_ipv6=False)
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:55 [parallel_state.py:957] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 0
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:55 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:55 [gpu_model_runner.py:1258] Starting to load model checkpoints/policy/checkpoint-0...
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:55 [parallel_state.py:957] rank 2 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 2
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:55 [parallel_state.py:957] rank 3 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 3
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:55 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:55 [parallel_state.py:957] rank 1 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 1
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:55 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:55 [cuda.py:221] Using Flash Attention backend on V1 engine.
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:55 [gpu_model_runner.py:1258] Starting to load model checkpoints/policy/checkpoint-0...
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:55 [gpu_model_runner.py:1258] Starting to load model checkpoints/policy/checkpoint-0...
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:55 [gpu_model_runner.py:1258] Starting to load model checkpoints/policy/checkpoint-0...
+(VllmWorker rank=0 pid=3345206) WARNING 11-03 18:01:55 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+(VllmWorker rank=3 pid=3345762) WARNING 11-03 18:01:55 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=1 pid=3345378) WARNING 11-03 18:01:55 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+(VllmWorker rank=2 pid=3345570) WARNING 11-03 18:01:56 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:00<00:01,  2.10it/s]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:00<00:01,  1.99it/s]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:01<00:00,  1.97it/s]
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:57 [loader.py:447] Loading weights took 1.55 seconds
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:01<00:00,  2.80it/s]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:01<00:00,  2.44it/s]
+(VllmWorker rank=0 pid=3345206) 
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:57 [loader.py:447] Loading weights took 1.65 seconds
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:57 [loader.py:447] Loading weights took 1.66 seconds
+(VllmWorker rank=1 pid=3345378) INFO 11-03 18:01:57 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 1.692987 seconds
+(VllmWorker rank=0 pid=3345206) INFO 11-03 18:01:57 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 1.783373 seconds
+(VllmWorker rank=3 pid=3345762) INFO 11-03 18:01:57 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 1.801115 seconds
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:58 [loader.py:447] Loading weights took 1.87 seconds
+(VllmWorker rank=2 pid=3345570) INFO 11-03 18:01:58 [gpu_model_runner.py:1273] Model loading took 3.5547 GiB and 2.235978 seconds
+ERROR 11-03 18:02:01 [core.py:390] EngineCore hit an exception: Traceback (most recent call last):
+ERROR 11-03 18:02:01 [core.py:390]   File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 378, in run_engine_core
+ERROR 11-03 18:02:01 [core.py:390]     engine_core = EngineCoreProc(*args, **kwargs)
+ERROR 11-03 18:02:01 [core.py:390]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ERROR 11-03 18:02:01 [core.py:390]   File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 319, in __init__
+ERROR 11-03 18:02:01 [core.py:390]     super().__init__(vllm_config, executor_class, log_stats)
+ERROR 11-03 18:02:01 [core.py:390]   File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 71, in __init__
+ERROR 11-03 18:02:01 [core.py:390]     self._initialize_kv_caches(vllm_config)
+ERROR 11-03 18:02:01 [core.py:390]   File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 136, in _initialize_kv_caches
+ERROR 11-03 18:02:01 [core.py:390]     kv_cache_configs = [
+ERROR 11-03 18:02:01 [core.py:390]                        ^
+ERROR 11-03 18:02:01 [core.py:390]   File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 137, in <listcomp>
+ERROR 11-03 18:02:01 [core.py:390]     get_kv_cache_config(vllm_config, kv_cache_spec_one_worker,
+ERROR 11-03 18:02:01 [core.py:390]   File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/core/kv_cache_utils.py", line 643, in get_kv_cache_config
+ERROR 11-03 18:02:01 [core.py:390]     check_enough_kv_cache_memory(vllm_config, kv_cache_spec, available_memory)
+ERROR 11-03 18:02:01 [core.py:390]   File "/home/ashwin/miniconda3/envs/pedagogy_new/lib/python3.11/site-packages/vllm/v1/core/kv_cache_utils.py", line 480, in check_enough_kv_cache_memory
+ERROR 11-03 18:02:01 [core.py:390]     raise ValueError("No available memory for the cache blocks. "
+ERROR 11-03 18:02:01 [core.py:390] ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine.
+ERROR 11-03 18:02:01 [core.py:390] 
+CRITICAL 11-03 18:02:01 [core_client.py:361] Got fatal signal from worker processes, shutting down. See stack trace above for root cause issue.

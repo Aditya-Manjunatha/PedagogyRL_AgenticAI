@@ -1,0 +1,7 @@
+{"time":"2025-10-15T10:07:43.139564993+05:30","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmp8thaas_8/port-385825.txt","pid":385825,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-10-15T10:07:43.14047402+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":385825}
+{"time":"2025-10-15T10:07:43.140463484+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-385825-386158-4435213/socket","Net":"unix"}}
+{"time":"2025-10-15T10:07:43.310861146+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-10-15T10:07:43.31677839+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"yzz9ngy2","id":"1(@)"}
+{"time":"2025-10-15T10:07:43.453647497+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"yzz9ngy2","id":"1(@)"}
+{"time":"2025-10-15T10:16:22.887088092+05:30","level":"INFO","msg":"server: parent process exited, terminating service process"}

@@ -1,0 +1,7 @@
+{"time":"2025-10-13T18:46:10.816991059+05:30","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmp_3sbfmgw/port-3613243.txt","pid":3613243,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-10-13T18:46:10.81777093+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":3613243}
+{"time":"2025-10-13T18:46:10.817793354+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-3613243-3613968-2280859672/socket","Net":"unix"}}
+{"time":"2025-10-13T18:46:10.998032015+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-10-13T18:46:11.006618985+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"axs3tvdr","id":"1(@)"}
+{"time":"2025-10-13T18:46:11.750758093+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"axs3tvdr","id":"1(@)"}
+{"time":"2025-10-13T18:51:57.085795253+05:30","level":"INFO","msg":"server: parent process exited, terminating service process"}

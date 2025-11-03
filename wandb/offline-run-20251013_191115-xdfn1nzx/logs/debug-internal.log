@@ -1,0 +1,8 @@
+{"time":"2025-10-13T19:11:15.415146209+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-13T19:11:15.847403525+05:30","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2025-10-13T19:11:15.847598633+05:30","level":"INFO","msg":"stream: created new stream","id":"xdfn1nzx"}
+{"time":"2025-10-13T19:11:15.847698676+05:30","level":"INFO","msg":"handler: started","stream_id":"xdfn1nzx"}
+{"time":"2025-10-13T19:11:15.847856658+05:30","level":"INFO","msg":"stream: started","id":"xdfn1nzx"}
+{"time":"2025-10-13T19:11:15.847899934+05:30","level":"INFO","msg":"writer: started","stream_id":"xdfn1nzx"}
+{"time":"2025-10-13T19:11:15.847920355+05:30","level":"INFO","msg":"sender: started","stream_id":"xdfn1nzx"}
+{"time":"2025-10-13T19:11:15.848786038+05:30","level":"WARN","msg":"runupserter: server does not expand metric globs but the x_server_side_expand_glob_metrics setting is set; ignoring"}

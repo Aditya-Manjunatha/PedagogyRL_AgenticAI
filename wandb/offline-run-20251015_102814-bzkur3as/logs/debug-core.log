@@ -1,0 +1,7 @@
+{"time":"2025-10-15T10:28:14.045210962+05:30","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpcn43jnlb/port-390617.txt","pid":390617,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-10-15T10:28:14.046165179+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":390617}
+{"time":"2025-10-15T10:28:14.046097696+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-390617-390872-1661569128/socket","Net":"unix"}}
+{"time":"2025-10-15T10:28:14.217965377+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-10-15T10:28:14.223967792+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"bzkur3as","id":"1(@)"}
+{"time":"2025-10-15T10:28:14.361588634+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"bzkur3as","id":"1(@)"}
+{"time":"2025-10-15T10:40:56.15221765+05:30","level":"INFO","msg":"server: parent process exited, terminating service process"}
